@@ -2,7 +2,7 @@
 
 
 * [Home](https://github.com/Biz1999/clean-arch-movie-categories/wiki)
-* [Equipe](https://github.com/Biz1999/clean-arch-movie-categories/wiki/Equipe)
+* [Descrição](https://github.com/Biz1999/clean-arch-movie-categories/wiki/Descrição)
 
 ### Diagramas:
 * [Diagrama de Casos de Uso](https://github.com/Biz1999/clean-arch-movie-categories/wiki/Diagrama-de-Casos-de-Uso)
