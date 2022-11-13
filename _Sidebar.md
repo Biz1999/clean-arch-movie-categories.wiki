@@ -5,7 +5,7 @@
 * [Equipe](https://github.com/Biz1999/clean-arch-movie-categories/wiki/Equipe)
 
 ### Diagramas:
-* [Diagrama de Casos de Uso]()
+* [Diagrama de Casos de Uso](https://github.com/Biz1999/clean-arch-movie-categories/wiki/Diagrama-de-Casos-de-Uso)
 * [Diagrama de Classes]()
 * [Diagramas de Sequência]()
 
