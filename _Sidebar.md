@@ -10,5 +10,5 @@
 * [Diagramas de Sequência]()
 
 ### Especificações:
-* [UC001 | Especificação | Cadastrar categoria]()
+* [UC001 | Especificação | Cadastrar categoria](https://github.com/Biz1999/clean-arch-movie-categories/wiki/UC001-%7C-Especifica%C3%A7%C3%A3o-%7C-Cadastrar-categoria)
 * [UC002 | Especificação | Buscar todas as categorias]()
