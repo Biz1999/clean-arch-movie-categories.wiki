@@ -25,7 +25,7 @@
     </tr>
     <tr>
       <td><b>Descrição</b></td>
-      <td>Informa um nome para a categoria e cadastra na plataforma</td>
+      <td>Informa um nome e disponibilidade para a categoria e cadastra na plataforma</td>
     </tr>
   </table>
 
