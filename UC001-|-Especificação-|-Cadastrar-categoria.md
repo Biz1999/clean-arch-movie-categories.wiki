@@ -16,7 +16,8 @@
 <pre>
 1. Usuário acessa o sistema para cadastrar uma categoria de filmes.
 2. Usuário informa o nome da categoria (campo <i>name</i>) e a disponibilidade (campo <i>available</i>).
-3. Categoria cadastrada e uma mensagem de sucesso é exibida.
+3. Sistema cadastra categoria.
+4. Sistema exibe uma mensagem de sucesso.
 </pre>
 
 
@@ -25,7 +26,7 @@
 <pre>
 2b. Usuário informa o nome de categoria já existente e a disponibilidade (campo <i>available</i>).
 2b1. Sistema não cadastra novamente a categoria, pois já existe.
-2b2. Retorna ao passo <b>3</b> do fluxo principal.
+2b2. Retorna ao passo <b>4</b> do fluxo principal.
 </pre>
 
 
