@@ -32,6 +32,7 @@
 
 #### Fluxos de exceção
 
+<pre>
 2c. Usuário informa o nome de categoria (campo <i>name</i>), e a disponibilidade (campo <i>available</i>) com tipo <i>double</i> ou <i>string</i> diferente de <i>"true"</i> e <i>"false"</i>.
 2c1. Sistema não cadastra a categoria, e exibe uma mensagem de erro de que não conseguiu deserializar o objeto.
 2c2. Retorna ao passo <b>1</b> do fluxo principal.
