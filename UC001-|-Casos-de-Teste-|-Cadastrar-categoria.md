@@ -1,9 +1,9 @@
 ### Tabela de Decisão
 |**Cenário**|**01**|**02**|**03**|**04**|**05**|**06**|
 |-----------|------|------|------|------|------|------|
-| **<i>name</i>** | Válido | Válido | Válido | Válido | Válido | Válido |
-| **<i>available</i>** | Válido | Válido | Válido | Válido | Válido | Válido |
-| **Resultado** | Válido | Válido | Válido | Válido | Válido | Válido |
+| **<i>name</i>** | Válido | Já existente | Válido | Válido | Válido | Não preenchido |
+| **<i>available</i>** | Válido | Válido | Já existente | Inválido | Não preenchido | Válido |
+| **Resultado** | Categoria cadastrada com sucesso.<br> Código 200 OK| Categoria não cadastrada novamente.<br> Código 200 OK | Categoria cadastrada com sucesso.<br> Código 200 OK | Categoria não cadastrada.<br> Código 400 Bad Request | Categoria não cadastrada.<br> Código 400 Bad Request | Categoria não cadastrada.<br> Código 400 Bad Request |
 
 ***
 
