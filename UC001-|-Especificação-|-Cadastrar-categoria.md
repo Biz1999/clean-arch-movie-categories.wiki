@@ -36,4 +36,12 @@
 2c. Usuário informa o nome de categoria (campo <i>name</i>), e a disponibilidade (campo <i>available</i>) com tipo <i>double</i> ou <i>string</i> diferente de <i>"true"</i> e <i>"false"</i>.
 2c1. Sistema não cadastra a categoria, e exibe uma mensagem de erro de que não conseguiu deserializar o objeto.
 2c2. Retorna ao passo <b>1</b> do fluxo principal.
+
+2d. Usuário informa o nome de categoria (campo <i>name</i>), e não preenche o campo disponibilidade (campo <i>available</i>).
+2d1. Sistema não cadastra a categoria, e exibe uma mensagem de erro com a informação que o campo <i>available</i> não pode ser nulo.
+2d2. Retorna ao passo <b>1</b> do fluxo principal.
+
+2e. Usuário não preenche o nome de categoria (campo <i>name</i>), e preenche o campo disponibilidade (campo <i>available</i>).
+2e1. Sistema não cadastra a categoria, e exibe uma mensagem de erro com a informação que o campo <i>name</i> não pode ser nulo.
+2e2. Retorna ao passo <b>1</b> do fluxo principal.
 </pre>
