@@ -5,6 +5,8 @@
 | **<i>available</i>** | Válido | Válido | Válido | Válido | Válido | Válido |
 | **Resultado** | Válido | Válido | Válido | Válido | Válido | Válido |
 
+***
+
 <details><summary><h3>Cenário 01 - Verificar cadastro da categoria com sucesso</h3></summary>
 </details>
 
