@@ -1,9 +1,9 @@
 ### Tabela de Decisão
 |**Cenário**|**01**|**02**|
 |-----------|------|------|
-| **<i>name</i>** | Válido | Válido |
-| **<i>available</i>** | Válido | Válido |
 | **Resultado** | Válido | Válido |
+
+Não há campos nesses cenários, porque é um GET de todas as categorias sem parâmetros de _query_, _path_ ou no _body_ da requisição.
 
 <details><summary><h3>Cenário 01 - Verificar busca das categorias cadastradas</h3></summary>
 </details>
