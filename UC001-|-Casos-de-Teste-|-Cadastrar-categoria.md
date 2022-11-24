@@ -26,11 +26,12 @@
 
 ✅ Criação da categoria com código de status 200 OK
 
-print
+![](https://github.com/Biz1999/clean-arch-movie-categories/blob/master/docs/v1/test_cases/create_category/1/category_created.jpg)
 
 ✅ Categoria retornada com sucesso com código de status 200 OK
 
-print
+![](https://github.com/Biz1999/clean-arch-movie-categories/blob/master/docs/v1/test_cases/create_category/1/get_categories.jpg)
+
 
 </details>
 
@@ -63,11 +64,13 @@ print
 
 ✅ Recriação da categoria com código de status 200 OK
 
-print
+![](https://github.com/Biz1999/clean-arch-movie-categories/blob/master/docs/v1/test_cases/create_category/2/category_recreated.jpg)
+
 
 ✅ Categoria não cadastrada novamente, pois não houve mudança no campo _available_
 
-print
+![](https://github.com/Biz1999/clean-arch-movie-categories/blob/master/docs/v1/test_cases/create_category/2/get_categories.jpg)
+
 
 </details>
 
@@ -103,7 +106,8 @@ print
 ❌ Código de status 500 _Internal Server Error_.
 
 
-print
+![](https://github.com/Biz1999/clean-arch-movie-categories/blob/master/docs/v1/test_cases/create_category/3/create_error.jpg)
+
 
 </details>
 
@@ -127,8 +131,8 @@ print
 ✅ Erro ao criar categoria com campo _message_ informando que não foi possível desserializar o objeto.<br>
 ✅ Código de status 400 _Bad Request_.
 
+![](https://github.com/Biz1999/clean-arch-movie-categories/blob/master/docs/v1/test_cases/create_category/4/error_create_category.jpg)
 
-print
 
 </details>
 
@@ -151,7 +155,8 @@ print
 ✅ Código de status 400 _Bad Request_.
 
 
-print
+![](https://github.com/Biz1999/clean-arch-movie-categories/blob/master/docs/v1/test_cases/create_category/5/create_category_error.jpg)
+
 
 </details>
 
@@ -173,7 +178,7 @@ print
 ✅ Erro ao criar categoria com informações de que o campo _name_ não pode ser nulo.<br>
 ✅ Código de status 400 _Bad Request_.
 
+![](https://github.com/Biz1999/clean-arch-movie-categories/blob/master/docs/v1/test_cases/create_category/6/create_category_error.jpg)
 
-print
 
 </details>
