@@ -27,7 +27,7 @@
 
 ✅ Categoria cadastrada retornada com sucesso com código de status 200 OK
 
-print
+![](https://github.com/Biz1999/clean-arch-movie-categories/blob/master/docs/v1/test_cases/get_all_categories/get_created_categories.jpg?raw=true)
 
 </details>
 
@@ -42,5 +42,5 @@ print
 
 ✅ Lista vazia retornada com sucesso com código de status 200 OK
 
-print
+![](https://github.com/Biz1999/clean-arch-movie-categories/blob/master/docs/v1/test_cases/get_all_categories/get_empty_categories.jpg)
 </details>
