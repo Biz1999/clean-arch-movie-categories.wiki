@@ -1,7 +1,7 @@
 ### Tabela de Decisão
 |**Cenário**|**01**|**02**|
 |-----------|------|------|
-| **Resultado** | Válido | Válido |
+| **Resultado** | Todos as categorias cadastradas retornadas com sucesso.<br> Código 200 OK | Lista vazia retornada com sucesso.<br> Código 200 OK|
 
 Não há campos nesses cenários, porque é um **GET** de todas as categorias sem parâmetros de _query_, _path_ ou no _body_ da requisição.
 
