@@ -1,7 +1,5 @@
 ### Tabela de Decisão
 
-Não há campos nesses cenários, porque é um **GET** de todas as categorias sem parâmetros de _query_, _path_ ou no _body_ da requisição.
-
 |**Cenário**|**01**|**02**|
 |-----------|------|------|
 |**_name_**| Válido | Não preenchido |
