@@ -35,6 +35,23 @@
 ***
 
 ### Tabela de Decisão
+
+
+TIPO | CAMPO | Valores aceitos | Valores não   aceitos
+-- | -- | -- | --
+Entrada | name | valor String | valor String
+Não existente no banco de dados | Existente no banco de   dados
+Vazio |  
+available | Valores Booleanos | Valores não booleanos
+Não existente no banco de dados | Existente no banco de   dados
+Saída | status | String e diferente de   vazio |  
+code | String e diferente de   vazio |  
+message | String e diferente de   vazio |  
+data | Lista |  
+
+
+
+
 |**Cenário**|**01**|**02**|**03**|**04**|**05**|**06**|
 |-----------|------|------|------|------|------|------|
 | **<i>name</i>** | Válido | Já existente | Válido | Válido | Válido | Não preenchido |
