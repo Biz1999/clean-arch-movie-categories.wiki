@@ -35,20 +35,62 @@
 ***
 
 ### Tabela de Decisão
-
-
-|   **<i> Tipo</i>**  |   **<i> Campo </i>**|        **<i> Valores Aceitos </i>**         |     **<i> Valores não aceitos </i>**     |
-|:-------:|:---------:|:-------------------------------:|:-----------------------------:|
-| **Entrada** |    name   | valor String                    | valor null                  |
-|         |           | Não existente no banco de dados | Existente no banco de   dados |
-|         |           | Vazio                           |                               |
-|         | available | Valores Booleanos, String "true" / "false", ou inteiro               | Valores não booleanos, String diferente "true" / "false" ou não inteiro        |
-|         |           | Não existente no banco de dados | Existente no banco de   dados |
-|  **Saída**  |   status  | String e diferente de   vazio   |                               |
-|         |    code   | String e diferente de   vazio   |                               |
-|         |  message  | String e diferente de   vazio   |                               |
-|         |    data   | Lista                           |                               |
-
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-xxp7">Tipo</th>
+    <th class="tg-xxp7">Campo</th>
+    <th class="tg-xxp7">Valores Aceitos</th>
+    <th class="tg-xxp7">Valores não aceitos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-wa1i" rowspan="5">Entrada</td>
+    <td class="tg-nrix" rowspan="3">name</td>
+    <td class="tg-nrix">valor&nbsp;&nbsp;&nbsp;String</td>
+    <td class="tg-nrix">valor&nbsp;&nbsp;&nbsp;null</td>
+  </tr>
+  <tr>
+    <td class="tg-nrix">Não existente no banco de dados</td>
+    <td class="tg-nrix">Existente&nbsp;&nbsp;&nbsp;no banco de dados</td>
+  </tr>
+  <tr>
+    <td class="tg-nrix">Vazio</td>
+    <td class="tg-nrix"></td>
+  </tr>
+  <tr>
+    <td class="tg-nrix" rowspan="2">available</td>
+    <td class="tg-nrix">Valores&nbsp;&nbsp;&nbsp;Booleanos, String "true" / "false", ou inteiro</td>
+    <td class="tg-nrix">Valores&nbsp;&nbsp;&nbsp;não booleanos, String diferente "true" / "false" ou não&nbsp;&nbsp;&nbsp;inteiro</td>
+  </tr>
+  <tr>
+    <td class="tg-nrix">Não existente no banco de dados</td>
+    <td class="tg-nrix">Existente&nbsp;&nbsp;&nbsp;no banco de dados</td>
+  </tr>
+  <tr>
+    <td class="tg-wa1i" rowspan="4">Saída</td>
+    <td class="tg-nrix">status</td>
+    <td class="tg-nrix">String&nbsp;&nbsp;&nbsp;e diferente de vazio</td>
+    <td class="tg-nrix"></td>
+  </tr>
+  <tr>
+    <td class="tg-nrix">code</td>
+    <td class="tg-nrix">String&nbsp;&nbsp;&nbsp;e diferente de vazio</td>
+    <td class="tg-nrix"></td>
+  </tr>
+  <tr>
+    <td class="tg-nrix">message</td>
+    <td class="tg-nrix">String&nbsp;&nbsp;&nbsp;e diferente de vazio</td>
+    <td class="tg-nrix"></td>
+  </tr>
+  <tr>
+    <td class="tg-nrix">data</td>
+    <td class="tg-nrix">Lista</td>
+    <td class="tg-nrix"></td>
+  </tr>
+</tbody>
+</table>
 
 |**Cenário**|**01**|**02**|**03**|**04**|**05**|**06**|
 |-----------|------|------|------|------|------|------|
