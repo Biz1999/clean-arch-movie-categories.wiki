@@ -1,3 +1,19 @@
+### Tabela de Cenários
+<table>
+    <tr>
+      <td><b>Cenário 01</b></td>
+      <td>Fluxo principal</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><b>Cenário 02</b></td>
+      <td>Fluxo principal</td>
+      <td>Fluxo alternativo 3b</td>
+    </tr>
+  </table>
+
+***
+
 ### Tabela de Decisão
 
 |**Cenário**|**01**|**02**|
@@ -6,6 +22,7 @@
 |**_available_**| Válido | Não preenchido |
 | **Resultado** | Todos as categorias cadastradas retornadas com sucesso no campo <i>data</i>.<br> Código de status de sucesso | Lista vazia retornada com sucesso no campo <i>data</i>.<br> Código de status de sucesso |
 
+***
 
 <details><summary><h3>Cenário 01 - Verificar busca das categorias cadastradas</h3></summary>
 
