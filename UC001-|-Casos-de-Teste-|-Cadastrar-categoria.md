@@ -39,10 +39,10 @@
 
 |   **<i> Tipo</i>**  |   **<i> Campo </i>**|        **<i> Valores Aceitos </i>**         |     **<i> Valores não aceitos </i>**     |
 |:-------:|:---------:|:-------------------------------:|:-----------------------------:|
-| **Entrada** |    name   | valor String                    | valor String                  |
+| **Entrada** |    name   | valor String                    | valor null                  |
 |         |           | Não existente no banco de dados | Existente no banco de   dados |
 |         |           | Vazio                           |                               |
-|         | available | Valores Booleanos               | Valores não booleanos         |
+|         | available | Valores Booleanos, String "true" / "false", ou inteiro               | Valores não booleanos, String diferente "true" / "false" ou não inteiro        |
 |         |           | Não existente no banco de dados | Existente no banco de   dados |
 |  **Saída**  |   status  | String e diferente de   vazio   |                               |
 |         |    code   | String e diferente de   vazio   |                               |
