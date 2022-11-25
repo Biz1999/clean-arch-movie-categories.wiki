@@ -37,6 +37,18 @@
 ### Tabela de Decisão
 
 
+|   **<i> Tipo</i>**  |   **<i> Campo </i>**|        **<i> Valores Aceitos </i>**         |     **<i> Valores não aceitos </i>**     |
+|:-------:|:---------:|:-------------------------------:|:-----------------------------:|
+| **Entrada** |    name   | valor String                    | valor String                  |
+|         |           | Não existente no banco de dados | Existente no banco de   dados |
+|         |           | Vazio                           |                               |
+|         | available | Valores Booleanos               | Valores não booleanos         |
+|         |           | Não existente no banco de dados | Existente no banco de   dados |
+|  **Saída**  |   status  | String e diferente de   vazio   |                               |
+|         |    code   | String e diferente de   vazio   |                               |
+|         |  message  | String e diferente de   vazio   |                               |
+|         |    data   | Lista                           |                               |
+
 
 |**Cenário**|**01**|**02**|**03**|**04**|**05**|**06**|
 |-----------|------|------|------|------|------|------|
