@@ -1,3 +1,39 @@
+### Tabela de Cenários
+<table>
+    <tr>
+      <td><b>Cenário 01</b></td>
+      <td>Fluxo principal</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><b>Cenário 02</b></td>
+      <td>Fluxo principal</td>
+      <td>Fluxo alternativo 2b</td>
+    </tr>
+    <tr>
+      <td><b>Cenário 03</b></td>
+      <td>Fluxo principal</td>
+      <td>Fluxo principal</td>
+    </tr>
+    <tr>
+      <td><b>Cenário 04</b></td>
+      <td>Fluxo principal</td>
+      <td>Fluxo de exceção 2c</td>
+    </tr>
+    <tr>
+      <td><b>Cenário 05</b></td>
+      <td>Fluxo principal</td>
+      <td>Fluxo de exceção 2d</td>
+    </tr>
+    <tr>
+      <td><b>Cenário 06</b></td>
+      <td>Fluxo principal</td>
+      <td>Fluxo de exceção 2e</td>
+    </tr>
+  </table>
+
+***
+
 ### Tabela de Decisão
 |**Cenário**|**01**|**02**|**03**|**04**|**05**|**06**|
 |-----------|------|------|------|------|------|------|
