@@ -6,7 +6,7 @@
 
 ### Diagramas:
 * [Diagrama de Casos de Uso](https://github.com/Biz1999/clean-arch-movie-categories/wiki/Diagrama-de-Casos-de-Uso)
-* [Diagrama de Classes]()
+* [Diagrama de Classes](https://github.com/Biz1999/clean-arch-movie-categories/wiki/Diagrama-de-Classes)
 * [Diagramas de Sequência]()
 
 ### Especificações:
